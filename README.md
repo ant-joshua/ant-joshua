@@ -1,6 +1,8 @@
 <h1 align="center">Antonius Joshua</h1>
 <p align="center">Go · TypeScript · Software Engineering Education</p>
 
+[![committers.top badge](https://user-badge.committers.top/indonesia_private/ant-joshua.svg)](https://user-badge.committers.top/indonesia_private/ant-joshua)
+
 ## About me
 
 I’m Antonius Joshua, a developer based in Indonesia. I build Go and TypeScript projects and share hands-on learning materials for software engineering in the AI era.

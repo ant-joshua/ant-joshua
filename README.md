@@ -21,3 +21,7 @@ I’m Antonius Joshua, a developer based in Indonesia. I build Go and TypeScript
 | [WebSocket Go](https://github.com/ant-joshua/websocket-go) | Go project exploring WebSocket communication. |
 | [Demo gRPC](https://github.com/ant-joshua/demo-grpc) | Go project demonstrating gRPC. |
 | [SSE Event](https://github.com/ant-joshua/sse-event) | TypeScript project exploring server-sent events. |
+
+## GitHub Stats
+
+![GitHub stats for Antonius Joshua](https://github-readme-stats.vercel.app/api?username=ant-joshua&show_icons=true&theme=github_dark)

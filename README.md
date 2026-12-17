@@ -24,8 +24,11 @@ I’m Antonius Joshua, a developer based in Indonesia. I build Go and TypeScript
 
 ## GitHub Stats
 
-![GitHub stats for Antonius Joshua](https://github-readme-stats.vercel.app/api?username=ant-joshua&show_icons=true&theme=github_dark)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ant-joshua&amp;show_icons=true&amp;theme=github_dark" alt="GitHub stats for Antonius Joshua" width="49%" valign="middle" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ant-joshua&amp;layout=compact&amp;theme=github_dark" alt="Top languages for Antonius Joshua" width="40%" valign="middle" />
+</p>
 
-![Top languages for Antonius Joshua](https://github-readme-stats.vercel.app/api/top-langs/?username=ant-joshua&layout=compact&theme=github_dark)
-
-![GitHub contribution streak for Antonius Joshua](https://streak-stats.demolab.com/?user=ant-joshua&theme=github-dark-blue)
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ant-joshua&amp;theme=github-dark-blue" alt="GitHub contribution streak for Antonius Joshua" width="72%" valign="middle" />
+</p>
